@@ -14,8 +14,8 @@ using System.Text;
 [assembly: AssemblyProduct("Solace Network Diagnostics")]
 [assembly: AssemblyCopyright("Copyright (c) 2026 NotEvilKitty - solaceclient.com")]
 [assembly: AssemblyTrademark("Solace")]
-[assembly: AssemblyVersion("1.1.0.0")]
-[assembly: AssemblyFileVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
+[assembly: AssemblyFileVersion("1.1.1.0")]
 
 static class Program
 {

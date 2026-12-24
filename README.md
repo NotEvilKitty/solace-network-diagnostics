@@ -2,7 +2,7 @@
 
 Read-only network checks that help find the cause of lag, timeouts and connection problems on the Solace / Project SMP network.
 
-Made by **NotEvilKitty** for **Solace** — [solaceclient.com](https://solaceclient.com). Version **1.1.0**. Works on Windows 10 and 11.
+Made by **NotEvilKitty** for **Solace** — [solaceclient.com](https://solaceclient.com). Version **1.1.1**. Works on Windows 10 and 11.
 
 ## Is it safe?
 

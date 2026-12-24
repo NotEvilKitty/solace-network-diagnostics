@@ -56,7 +56,7 @@ $Config = [ordered]@{
     LoadTestBytes       = 25000000           # ~25 MB, only if load test is chosen
     LoadTestUrl         = 'https://speed.cloudflare.com/__down?bytes='
 }
-$ScriptVersion = '1.1.0'
+$ScriptVersion = '1.1.1'
 $ReportName    = 'Solace Network Diagnostics Report.txt'
 
 if ($Quick) {

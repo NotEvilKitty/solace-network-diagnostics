@@ -1,7 +1,7 @@
 SOLACE NETWORK DIAGNOSTICS - WHAT IT DOES, STEP BY STEP
 =======================================================
 Solace  |  by NotEvilKitty  |  https://solaceclient.com
-Version 1.1.0 - for Windows 10 and Windows 11
+Version 1.1.1 - for Windows 10 and Windows 11
 
 WHAT THE EXE IS
 "Solace Network Diagnostics.exe" is a small launcher with the tool's PowerShell
