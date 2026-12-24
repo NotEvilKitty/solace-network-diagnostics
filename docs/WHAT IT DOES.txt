@@ -1,0 +1,85 @@
+SOLACE NETWORK DIAGNOSTICS - WHAT IT DOES, STEP BY STEP
+=======================================================
+Solace  |  by NotEvilKitty  |  https://solaceclient.com
+Version 1.1.0 - for Windows 10 and Windows 11
+
+WHAT THE EXE IS
+"Solace Network Diagnostics.exe" is a small launcher with the tool's PowerShell
+script packed inside it. When you open it, it:
+  1. Puts the script in %LOCALAPPDATA%\Solace-Network-Diagnostics\app\
+  2. Runs it with Windows PowerShell (built into Windows) in the same window.
+The tool is READ-ONLY. It changes no settings on your PC.
+
+---------------------------------------------------------------------------
+STEP 0 - START
+- Shows what the tool does and does not do.
+- Checks your Windows version (made for Windows 10 / 11).
+- Asks 2 questions: online lookups (Y/N) and load test (Y/N).
+
+STEP 1 - PC INFORMATION
+- Windows version, CPU, RAM, graphics card, uptime, time zone.
+
+STEP 2 - NETWORK ADAPTERS
+- Wi-Fi or cable, link speed, adapter drivers, local IP, router, DNS servers,
+  VPN-like adapters, Wi-Fi signal strength and band.
+- Does NOT read Wi-Fi names (SSID) or MAC addresses.
+
+STEP 3 - PUBLIC IP AND ISP  (only if you allowed online lookups)
+- Asks ipinfo.io / ipify.org for your public IP, ISP and city-level location.
+
+STEP 4 - DNS CHECKS
+- Can your PC find projectsmp.org (Java and Bedrock addresses)?
+- How fast your DNS answers compared to public DNS (1.1.1.1 and 8.8.8.8).
+
+STEP 5 - BASIC INTERNET CHECKS
+- Ping to your router, to the internet, and IPv6 reachability.
+
+STEP 6 - PACKET SIZE (MTU) CHECK
+- Finds the biggest packet that passes without being split.
+
+STEP 7 - SOLACE CONNECTION
+- Real Minecraft Java status pings (same as the server list ping).
+- Java connection time.
+- Bedrock pings on port 19132.
+
+STEP 8 - STABILITY TEST  (about 2 minutes)
+- Pings your router, the internet and Solace once per second.
+- Also does a Minecraft ping every 15 seconds.
+- Finds spikes, packet loss, jitter and drop-outs. Tracks Wi-Fi signal.
+
+STEP 9 - LOAD TEST  (optional, only if you said yes)
+- Downloads about 25 MB from Cloudflare while measuring ping, to find
+  "bufferbloat" (ping going up when the internet is busy).
+
+STEP 10 - ROUTE CHECK
+- Traceroute to Solace and to the internet.
+- Router-by-router test: pings every router on the path at the same time, to
+  find where loss or lag really starts.
+
+STEP 11 - ANALYSING RESULTS
+- Looks for likely causes (Wi-Fi, router, ISP route, DNS, server side) and
+  writes them as hints. Hints are not proof.
+
+FINISH - ONE REPORT FILE
+- Writes ONE file to your Desktop: "Solace Network Diagnostics Report.txt"
+  Top: summary, possible issues, test status, DNS, stability, PC info, route.
+  Bottom: detailed log for Solace staff to debug.
+- Opens File Explorer with that file selected.
+
+---------------------------------------------------------------------------
+WHAT IT NEVER DOES
+- Change network, firewall, registry or system settings.
+- Upload anything. You decide what to send to staff.
+- Read passwords, browser data, cookies, personal files, Wi-Fi names or MAC
+  addresses.
+
+WHAT IS IN THE REPORT (so you know before sending)
+- Your local IP addresses and router address.
+- If you allowed lookups: your public IP, ISP and city-level location.
+- The routers between you and Solace.
+Only send it to Solace staff.
+
+FILES IT USES
+- Desktop:  Solace Network Diagnostics Report.txt   (the only file you need)
+- %LOCALAPPDATA%\Solace-Network-Diagnostics\app\     the script the exe runs
+To remove the tool completely: delete the exe and that folder.

@@ -1,0 +1,36 @@
+SOLACE NETWORK DIAGNOSTICS - HOW TO RUN
+=======================================
+Solace  |  by NotEvilKitty  |  https://solaceclient.com
+
+Works on: Windows 10 and Windows 11 (64-bit or 32-bit).
+Needs:    nothing extra. No admin needed.
+Time:     about 8 - 12 minutes.
+
+BEFORE YOU START
+- Run it when the lag is happening, on the same PC and network you play on.
+- Close Minecraft. Pause big downloads, streams and updates.
+
+STEPS
+1. Right-click the zip > "Extract All" > Extract.
+2. Open the extracted folder and double-click "Solace Network Diagnostics.exe".
+3. If you see "Windows protected your PC": click "More info", then "Run anyway".
+   (This shows because the file is new and not signed. It is not a virus warning.)
+4. Question 1: "Allow online lookups?"  Y is recommended.
+   It lets the tool find your ISP and the rough location of routers on the path.
+5. Question 2: "Run the load test?"  Say N if you are on mobile data or have a
+   small data limit (it downloads about 25 MB).
+6. Wait. Keep the window open. Do not use the internet heavily while it runs.
+7. When it says TEST FINISHED, a File Explorer window opens with your report
+   selected. Press Enter to close the tool.
+
+YOUR REPORT
+- One file is saved on your Desktop: "Solace Network Diagnostics Report.txt"
+- Send that ONE file to Solace staff in a support ticket.
+- It has your IP address and ISP, so only send it to Solace staff.
+- If the tool closed early, the file still holds the log up to that point.
+  Send it anyway.
+
+IF IT DOES NOT START
+- Antivirus removed or blocked it: allow "Solace Network Diagnostics.exe" in
+  your antivirus and extract it again.
+- Nothing happens: make sure you extracted the zip first.
